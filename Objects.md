@@ -1,5 +1,3 @@
-# Objects
-
 ## The SabresObject
 
 Storing data in Sabres is built around the `SabresObject`. Each `SabresObject` contains key-value pairs of Sabres compatible data. This data is schemaless, which means that you don't need to specify ahead of time what keys exist on each `SabresObject`. You simply set whatever key-value pairs you want, and Sabres will store it.
