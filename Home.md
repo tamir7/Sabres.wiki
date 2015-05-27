@@ -1,4 +1,4 @@
-Sabres is an ORM library that exposes a [Parse]-like API.
+**Sabres** is an ORM library that exposes a [Parse]-like API.
 
 Like [Parse] is has dual API: a callback based API and a [Bolts Tasks] based API.
 
