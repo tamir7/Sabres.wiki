@@ -8,5 +8,7 @@ Jump to:
 
 ###### [[Objects]] - Creating, saving, deleting, updating and getting objects with Sabres.
 
+##### [[Queries]] - Retrieve or Count objects from Sabres with or without constraints.
+
 [Parse]: http://parse.com
 [Bolts Tasks]: https://github.com/BoltsFramework/Bolts-Android
