@@ -223,7 +223,7 @@ To create a `SabresObject` subclass:
 
 1. Declare a subclass which extends `SabresObject`.
 
-2. Call SabresObject.registerSubclass(YourClass.class) in your Application `onCreate` before calling `Parse.initialize()`. The following code successfully implements and registers the `Movie` subclass of `SabresObject`:
+2. Call SabresObject.registerSubclass(YourClass.class) in your Application `onCreate` before calling `Sabres.initialize()`. The following code successfully implements and registers the `Movie` subclass of `SabresObject`:
 
 ```java
 // Movie.java
