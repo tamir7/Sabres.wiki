@@ -10,5 +10,8 @@ Jump to:
 
 ###### [[Queries]] - Retrieve or Count objects from Sabres with or without constraints.
 
+###### [Javadoc] - full API documentation.
+
 [Parse]: http://parse.com
 [Bolts Tasks]: https://github.com/BoltsFramework/Bolts-Android
+[Javadoc]: http://tamir7.github.io/Sabres/
